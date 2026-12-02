@@ -1,0 +1,2067 @@
+{
+  "schemaVersion": 1,
+  "id": "f06a01b7-9cab-4aca-b9c5-536d2c151180",
+  "name": "Brinebell",
+  "revision": 187,
+  "setting": {
+    "genre": "custom",
+    "description": "An ink-and-watercolor fantasy of a Mediterranean tidal port. Two tradespeople cross the salt market and a flooded ceramic cistern to reclaim a stolen tide bell before the incoming spring tide. No modern city, technology or existing franchise."
+  },
+  "design": {
+    "visual": {
+      "palette": "πλούσια φυσικά χρώματα",
+      "materials": "χρησιμοποιημένα, με λεπτομέρεια",
+      "camera": "σταθερή side view",
+      "resolution": 1080,
+      "outline": "διακριτικά",
+      "referenceRule": "ταυτότητα και ενδυμασία"
+    },
+    "world": {
+      "levelCount": 3,
+      "levelLength": 2600,
+      "districts": 2,
+      "landmarks": 1,
+      "physicalGroups": true,
+      "occlusion": "μάσκες ανά βάθος"
+    },
+    "heroes": {
+      "players": 2,
+      "duplicateHero": false,
+      "walkFrames": 8,
+      "transitionFrames": 4,
+      "special": "παρατεταμένη επίθεση",
+      "heldPoses": true
+    },
+    "enemies": {
+      "typeCount": 3,
+      "entranceVariety": 2,
+      "bossPhases": 1,
+      "bossWaves": true,
+      "counterplay": "διαφορετική ανά τύπο",
+      "friendlyTelegraphs": true
+    },
+    "progression": {
+      "story": true,
+      "practice": true,
+      "continue": true,
+      "saveSlots": 6,
+      "thumbnails": true,
+      "minigames": true
+    },
+    "items": {
+      "weapons": "ρόπαλο, ρίψεις, ειδικό εργαλείο",
+      "airUse": true,
+      "breakables": "ξύλο, γυαλί, μέταλλο",
+      "debrisLife": 3,
+      "blinkDebris": true,
+      "lifePickups": true
+    },
+    "economy": {
+      "currency": "Νομίσματα",
+      "shops": true,
+      "shopChoices": 4,
+      "collectibleCount": 6,
+      "setRewards": true,
+      "noticePlacement": "χωρίς κάλυψη δράσης"
+    },
+    "story": {
+      "synopsis": "",
+      "tone": "χιουμοριστικό",
+      "cutsceneStyle": "κινούμενα comic panels",
+      "typewriter": true,
+      "chapterEnd": true,
+      "puzzles": false
+    },
+    "presentation": {
+      "menuStyle": "arcade μεγάλα γραφικά",
+      "languages": "ελληνικά, αγγλικά, ουκρανικά",
+      "defaultLanguage": "ελληνικά",
+      "portraits": "μεγάλο",
+      "fontTheme": "ευανάγνωστη arcade",
+      "hudPriority": "ζωή, ζωές, ενέργεια"
+    },
+    "input": {
+      "gamepad": true,
+      "actionButtons": 4,
+      "analogStick": true,
+      "leftHanded": true,
+      "portrait": "handheld",
+      "landscape": "full screen"
+    },
+    "audio": {
+      "musicMood": "περιπετειώδες arcade",
+      "musicVolume": 65,
+      "sfxVolume": 80,
+      "ambienceVolume": 35,
+      "separateBuses": true,
+      "unlockChimes": true
+    },
+    "accessibility": {
+      "reducedMotion": true,
+      "highContrast": true,
+      "textScale": 1,
+      "photosensitivity": true,
+      "requiredVerification": true,
+      "deviceHonesty": true
+    }
+  },
+  "characters": [
+    {
+      "id": "c6999803-0548-46a7-8095-6cc4c95c637f",
+      "name": "Mara",
+      "source": "790a3052-a73b-4089-a345-ab4e32936592",
+      "selected": "92f17036-9645-46db-8da8-9d3e99e2b5bb",
+      "height": 116,
+      "groundAnchor": 0.97,
+      "center": 0.5,
+      "columns": 4,
+      "rows": 4,
+      "frames": 8,
+      "idleFrame": 12,
+      "fps": 10,
+      "treatment": "reference",
+      "referenceRegistration": {
+        "columns": 1,
+        "rows": 1,
+        "frames": 1,
+        "fps": 10,
+        "idleFrame": 0,
+        "groundAnchor": 1,
+        "center": 0.5
+      },
+      "idleAsset": null,
+      "hurtFrame": 14,
+      "fallFrame": 15,
+      "jumpFrame": 9,
+      "runFrames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "blockFrame": 13,
+      "attackFrames": [],
+      "airAttackFrames": [],
+      "attackSource": "selected",
+      "actionsAsset": "1377a0ca-a0d2-45cb-8c6d-1aecaf100517",
+      "actionRegistration": {
+        "columns": 4,
+        "rows": 4,
+        "groundAnchor": 0.97,
+        "center": 0.5,
+        "punchFrames": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "kickFrames": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "airKickFrames": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "specialFrames": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "heldAsset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+      "heldRegistration": {
+        "columns": 4,
+        "rows": 2,
+        "frames": 3,
+        "idleFrame": 0,
+        "fps": 10,
+        "groundAnchor": 0.965,
+        "center": 0.5,
+        "attackFrames": [
+          4,
+          5,
+          6
+        ],
+        "airAttackFrames": [
+          7
+        ],
+        "jumpFrame": 7
+      },
+      "animations": {
+        "heldIdle": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldWalk": {
+          "asset": "5e9a3b2f-d0b5-483b-875d-f190a8be963b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.5,
+          "scale": 1,
+          "url": "assets/5e9a3b2f-d0b5-483b-875d-f190a8be963b.webp"
+        },
+        "heldStart": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldStop": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            2,
+            0
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldPunch": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "contactFrame": 1,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldAir": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            7
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldJump": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            7
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "heldLand": {
+          "asset": "c1b1a579-e230-43bf-89fc-5d46cd1053d8",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            6,
+            0
+          ],
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp"
+        },
+        "walkDown": {
+          "asset": "f7ebb9d2-238c-4845-a140-e3be3189baa5",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/f7ebb9d2-238c-4845-a140-e3be3189baa5.webp"
+        },
+        "walkUp": {
+          "asset": "f7ebb9d2-238c-4845-a140-e3be3189baa5",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/f7ebb9d2-238c-4845-a140-e3be3189baa5.webp"
+        },
+        "punch": {
+          "asset": "1377a0ca-a0d2-45cb-8c6d-1aecaf100517",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/1377a0ca-a0d2-45cb-8c6d-1aecaf100517.webp"
+        },
+        "kick": {
+          "asset": "1377a0ca-a0d2-45cb-8c6d-1aecaf100517",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/1377a0ca-a0d2-45cb-8c6d-1aecaf100517.webp"
+        },
+        "airkick": {
+          "asset": "1377a0ca-a0d2-45cb-8c6d-1aecaf100517",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/1377a0ca-a0d2-45cb-8c6d-1aecaf100517.webp"
+        },
+        "special": {
+          "asset": "1377a0ca-a0d2-45cb-8c6d-1aecaf100517",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/1377a0ca-a0d2-45cb-8c6d-1aecaf100517.webp"
+        },
+        "heldLift": {
+          "asset": "348416b4-b3be-417b-a06c-05e3b0c992b9",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "groundAnchor": 0.958,
+          "center": 0.48,
+          "scale": 1,
+          "url": "assets/348416b4-b3be-417b-a06c-05e3b0c992b9.webp"
+        },
+        "heldThrow": {
+          "asset": "348416b4-b3be-417b-a06c-05e3b0c992b9",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.97,
+          "center": 0.48,
+          "scale": 1,
+          "contactFrame": 2,
+          "url": "assets/348416b4-b3be-417b-a06c-05e3b0c992b9.webp"
+        },
+        "hurt": {
+          "asset": "92f17036-9645-46db-8da8-9d3e99e2b5bb",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            14
+          ],
+          "groundAnchor": 0.93,
+          "center": 0.5,
+          "url": "assets/92f17036-9645-46db-8da8-9d3e99e2b5bb.webp"
+        },
+        "fall": {
+          "asset": "92f17036-9645-46db-8da8-9d3e99e2b5bb",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            15
+          ],
+          "groundAnchor": 0.9,
+          "center": 0.5,
+          "url": "assets/92f17036-9645-46db-8da8-9d3e99e2b5bb.webp"
+        },
+        "heldWalkDown": {
+          "asset": "51c7d791-4e1b-4e63-87c3-ad143857c4ab",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/51c7d791-4e1b-4e63-87c3-ad143857c4ab.webp"
+        },
+        "heldWalkUp": {
+          "asset": "51c7d791-4e1b-4e63-87c3-ad143857c4ab",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/51c7d791-4e1b-4e63-87c3-ad143857c4ab.webp"
+        }
+      },
+      "rules": {
+        "life.startEnergy": 100,
+        "enemy.pressure": 1.5,
+        "world.encounterLead": 225
+      },
+      "url": "assets/92f17036-9645-46db-8da8-9d3e99e2b5bb.webp",
+      "idleUrl": null,
+      "heldUrl": "assets/c1b1a579-e230-43bf-89fc-5d46cd1053d8.webp",
+      "actionsUrl": "assets/1377a0ca-a0d2-45cb-8c6d-1aecaf100517.webp"
+    },
+    {
+      "id": "045a24c4-f7b9-4329-bb12-56a3ffceda3f",
+      "name": "Teo",
+      "source": "d13dc401-c89b-4ade-86ed-0ae4a312972c",
+      "selected": "57539685-66aa-4065-af4f-639e973e0ca9",
+      "height": 126,
+      "groundAnchor": 0.97,
+      "center": 0.5,
+      "columns": 4,
+      "rows": 4,
+      "frames": 8,
+      "idleFrame": 12,
+      "fps": 10,
+      "treatment": "reference",
+      "referenceRegistration": {
+        "columns": 1,
+        "rows": 1,
+        "frames": 1,
+        "fps": 10,
+        "idleFrame": 0,
+        "groundAnchor": 1,
+        "center": 0.5
+      },
+      "idleAsset": null,
+      "hurtFrame": 14,
+      "fallFrame": 15,
+      "jumpFrame": 9,
+      "runFrames": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "blockFrame": 13,
+      "attackFrames": [],
+      "airAttackFrames": [],
+      "attackSource": "selected",
+      "actionsAsset": "56fe5db8-cfbf-4d8d-8aa7-918faffbf981",
+      "actionRegistration": {
+        "columns": 4,
+        "rows": 4,
+        "groundAnchor": 0.97,
+        "center": 0.5,
+        "punchFrames": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "kickFrames": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "airKickFrames": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "specialFrames": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "heldAsset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+      "heldRegistration": {
+        "columns": 4,
+        "rows": 2,
+        "frames": 3,
+        "idleFrame": 0,
+        "fps": 10,
+        "groundAnchor": 0.96,
+        "center": 0.5,
+        "attackFrames": [
+          4,
+          5,
+          6
+        ],
+        "airAttackFrames": [
+          7
+        ],
+        "jumpFrame": 7
+      },
+      "animations": {
+        "heldIdle": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0
+          ],
+          "groundAnchor": 0.905,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldWalk": {
+          "asset": "29bc48ce-f542-4398-8567-c5003e9c1d21",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.96,
+          "center": 0.535,
+          "scale": 1,
+          "url": "assets/29bc48ce-f542-4398-8567-c5003e9c1d21.webp"
+        },
+        "heldStart": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1
+          ],
+          "groundAnchor": 0.905,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldStop": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            2,
+            0
+          ],
+          "groundAnchor": 0.905,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldPunch": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            4,
+            5,
+            6
+          ],
+          "groundAnchor": 0.926,
+          "center": 0.5,
+          "contactFrame": 1,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldAir": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            7
+          ],
+          "groundAnchor": 0.8,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldJump": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            7
+          ],
+          "groundAnchor": 0.8,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "heldLand": {
+          "asset": "c7be43e5-7be9-4f96-83cb-8c8d8feab38b",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            6,
+            0
+          ],
+          "groundAnchor": 0.926,
+          "center": 0.5,
+          "scale": 1.04,
+          "url": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp"
+        },
+        "walkDown": {
+          "asset": "5ca7e8b7-d139-448f-900f-142d72c2b485",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/5ca7e8b7-d139-448f-900f-142d72c2b485.webp"
+        },
+        "walkUp": {
+          "asset": "5ca7e8b7-d139-448f-900f-142d72c2b485",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "groundAnchor": 0.976,
+          "center": 0.5,
+          "scale": 0.98,
+          "url": "assets/5ca7e8b7-d139-448f-900f-142d72c2b485.webp"
+        },
+        "punch": {
+          "asset": "56fe5db8-cfbf-4d8d-8aa7-918faffbf981",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/56fe5db8-cfbf-4d8d-8aa7-918faffbf981.webp"
+        },
+        "kick": {
+          "asset": "56fe5db8-cfbf-4d8d-8aa7-918faffbf981",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/56fe5db8-cfbf-4d8d-8aa7-918faffbf981.webp"
+        },
+        "airkick": {
+          "asset": "56fe5db8-cfbf-4d8d-8aa7-918faffbf981",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/56fe5db8-cfbf-4d8d-8aa7-918faffbf981.webp"
+        },
+        "special": {
+          "asset": "56fe5db8-cfbf-4d8d-8aa7-918faffbf981",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            12,
+            13,
+            14,
+            15
+          ],
+          "contactFrame": 2,
+          "groundAnchor": 0.965,
+          "center": 0.5,
+          "url": "assets/56fe5db8-cfbf-4d8d-8aa7-918faffbf981.webp"
+        },
+        "walk": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.875,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "run": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "groundAnchor": 0.75,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "idle": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            12
+          ],
+          "groundAnchor": 0.734,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "block": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            13
+          ],
+          "groundAnchor": 0.732,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "hurt": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            14
+          ],
+          "groundAnchor": 0.734,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "fall": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            15
+          ],
+          "groundAnchor": 0.665,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "jump": {
+          "asset": "57539685-66aa-4065-af4f-639e973e0ca9",
+          "columns": 4,
+          "rows": 4,
+          "frames": [
+            9
+          ],
+          "groundAnchor": 0.755,
+          "center": 0.52,
+          "scale": 1.5,
+          "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp"
+        },
+        "heldLift": {
+          "asset": "28023e9d-e173-4893-a066-152990b8b784",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "groundAnchor": 0.939,
+          "center": 0.48,
+          "scale": 1.04,
+          "url": "assets/28023e9d-e173-4893-a066-152990b8b784.webp"
+        },
+        "heldThrow": {
+          "asset": "28023e9d-e173-4893-a066-152990b8b784",
+          "columns": 4,
+          "rows": 2,
+          "frames": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "groundAnchor": 0.957,
+          "center": 0.48,
+          "scale": 1.04,
+          "contactFrame": 2,
+          "url": "assets/28023e9d-e173-4893-a066-152990b8b784.webp"
+        }
+      },
+      "rules": {
+        "life.startEnergy": 100,
+        "enemy.pressure": 1.5,
+        "world.encounterLead": 225
+      },
+      "url": "assets/57539685-66aa-4065-af4f-639e973e0ca9.webp",
+      "idleUrl": null,
+      "heldUrl": "assets/c7be43e5-7be9-4f96-83cb-8c8d8feab38b.webp",
+      "actionsUrl": "assets/56fe5db8-cfbf-4d8d-8aa7-918faffbf981.webp"
+    }
+  ],
+  "combat": {
+    "enabled": true,
+    "difficulty": "easy",
+    "playerHp": 100,
+    "lives": 3,
+    "damage": 20,
+    "range": 88,
+    "cooldown": 0.36,
+    "invulnerability": 0.7,
+    "waveDelay": 1.4,
+    "types": [
+      {
+        "id": "3a8ea3c5-8d59-47b7-a733-83aa26f54370",
+        "name": "Πήλινος φύλακας",
+        "preset": "fox",
+        "behavior": "brawler",
+        "hp": 38,
+        "speed": 90,
+        "damage": 9,
+        "range": 60,
+        "tell": 0.75,
+        "cooldown": 1.4,
+        "height": 92,
+        "asset": "ee15f6f0-679e-4c63-adeb-ecd46bbb061c",
+        "columns": 4,
+        "rows": 2,
+        "walkFrames": 2,
+        "anchor": 0.94,
+        "center": 0.5,
+        "idleFrame": 2,
+        "tellFrame": 3,
+        "attackFrames": [
+          4
+        ],
+        "hurtFrame": 5,
+        "fallFrame": 6,
+        "defeatedFrame": 7,
+        "localizedName": {
+          "el": "Πήλινος φύλακας",
+          "en": "Clay Guard",
+          "uk": "Глиняний вартовий"
+        },
+        "approach": "close",
+        "signature": "ring",
+        "url": "assets/ee15f6f0-679e-4c63-adeb-ecd46bbb061c.webp"
+      },
+      {
+        "id": "29fc83d6-fe0a-44bd-996d-956c263695e2",
+        "name": "Χάλκινος δρομέας",
+        "preset": "hedgehog",
+        "behavior": "charger",
+        "hp": 44,
+        "speed": 75,
+        "damage": 13,
+        "range": 125,
+        "tell": 1,
+        "cooldown": 1.8,
+        "height": 118,
+        "asset": "ff53a9a0-49ef-4422-aa15-48aa4b18a807",
+        "columns": 4,
+        "rows": 2,
+        "walkFrames": 2,
+        "anchor": 0.97,
+        "center": 0.5,
+        "idleFrame": 2,
+        "tellFrame": 3,
+        "attackFrames": [
+          4
+        ],
+        "hurtFrame": 5,
+        "fallFrame": 6,
+        "defeatedFrame": 7,
+        "localizedName": {
+          "el": "Χάλκινος δρομέας",
+          "en": "Copper Runner",
+          "uk": "Мідний бігун"
+        },
+        "approach": "burst",
+        "signature": "dash",
+        "url": "assets/ff53a9a0-49ef-4422-aa15-48aa4b18a807.webp"
+      },
+      {
+        "id": "395dcd03-14a1-4714-b7f5-89413a31724b",
+        "name": "Ο Καμπανάρης",
+        "preset": "witch",
+        "behavior": "brawler",
+        "hp": 83,
+        "speed": 60,
+        "damage": 10,
+        "range": 86,
+        "tell": 1.1,
+        "cooldown": 2,
+        "height": 143,
+        "asset": "1aa5054d-053b-44fc-a422-d89255bdbd0e",
+        "columns": 4,
+        "rows": 2,
+        "walkFrames": 2,
+        "anchor": 0.94,
+        "center": 0.5,
+        "idleFrame": 2,
+        "tellFrame": 3,
+        "attackFrames": [
+          4
+        ],
+        "hurtFrame": 5,
+        "fallFrame": 6,
+        "defeatedFrame": 7,
+        "localizedName": {
+          "el": "Ο Καμπανάρης",
+          "en": "The Bellkeeper",
+          "uk": "Дзвонар"
+        },
+        "approach": "lumber",
+        "signature": "ring",
+        "url": "assets/1aa5054d-053b-44fc-a422-d89255bdbd0e.webp"
+      }
+    ],
+    "waves": [
+      {
+        "id": "2248a0e7-cfd3-45be-888d-9ac6d46eab34",
+        "name": "Φρουρά της Αλαταγοράς",
+        "units": [
+          {
+            "typeId": "3a8ea3c5-8d59-47b7-a733-83aa26f54370",
+            "count": 2,
+            "side": "alternate",
+            "delay": 0.6
+          }
+        ]
+      },
+      {
+        "id": "035b218e-3df3-402c-ab45-281dbe699baf",
+        "name": "Περίπολος του αγωγού",
+        "units": [
+          {
+            "typeId": "3a8ea3c5-8d59-47b7-a733-83aa26f54370",
+            "count": 1,
+            "side": "left",
+            "delay": 0.2
+          },
+          {
+            "typeId": "29fc83d6-fe0a-44bd-996d-956c263695e2",
+            "count": 1,
+            "side": "right",
+            "delay": 0.5
+          }
+        ]
+      },
+      {
+        "id": "7e09c292-ae4f-4399-bdef-5158ca17ad36",
+        "name": "Φρουρά της καμπάνας",
+        "units": [
+          {
+            "typeId": "395dcd03-14a1-4714-b7f5-89413a31724b",
+            "count": 1,
+            "side": "right",
+            "delay": 0.3
+          },
+          {
+            "typeId": "3a8ea3c5-8d59-47b7-a733-83aa26f54370",
+            "count": 1,
+            "side": "left",
+            "delay": 0.8
+          }
+        ]
+      }
+    ],
+    "rules": {
+      "life.startEnergy": 100,
+      "enemy.pressure": 1.5,
+      "world.encounterLead": 225
+    }
+  },
+  "campaign": {
+    "enabled": true,
+    "releaseChecks": true,
+    "title": {
+      "el": "Brinebell",
+      "en": "Brinebell",
+      "uk": "Brinebell"
+    },
+    "opening": {
+      "el": "Κάποιος έκοψε το σκοινί της καμπάνας. Χωρίς το σήμα της, οι βάρκες θα μπουν στο στενό την ώρα που γυρίζει το νερό. Η Μάρα και ο Τέο έχουν μία παλίρροια για να τη βρουν.",
+      "en": "Someone cut the bell rope. Without its signal the boats will enter the narrows as the tide turns. Mara and Teo have one tide to find it.",
+      "uk": "Хтось перерізав мотузку дзвона. Без сигналу човни ввійдуть у протоку під час припливу. Мара й Тео мають один приплив, щоб повернути дзвін."
+    },
+    "ending": {
+      "el": "Το σήμα έφτασε εγκαίρως. Η Ίριδα στήνει ξανά τον πάγκο της και ο Τέο κρεμά ένα νέο σκοινί. Η Μάρα μένει στο μόλο ώσπου να περάσει κι η τελευταία βάρκα.",
+      "en": "The signal reached the boats in time. Iris sets out her jars. Teo hangs a new rope, and Mara stays on the quay until the last boat passes.",
+      "uk": "Човни вчасно почули сигнал. Ірис розставляє банки. Тео вішає нову мотузку, а Мара чекає на причалі, поки пройде останній човен."
+    },
+    "items": [
+      {
+        "id": "3f22cc88-b3a4-4bb7-85b0-72c98eeffd9b",
+        "kind": "heal",
+        "name": {
+          "el": "Τσάι του μόλου",
+          "en": "Quay Tea",
+          "uk": "Чай із причалу"
+        },
+        "cost": 5,
+        "value": 30,
+        "set": "",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 0,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "34716f61-e617-4c61-a1f3-949a7e496e30",
+        "kind": "energy",
+        "name": {
+          "el": "Κρύσταλλος αλατιού",
+          "en": "Salt Crystal",
+          "uk": "Кристал солі"
+        },
+        "cost": 7,
+        "value": 30,
+        "set": "",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 1,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "a9b66606-2915-43eb-959d-cf2f28920896",
+        "kind": "maxhp",
+        "name": {
+          "el": "Φυλαχτό από όστρακο",
+          "en": "Shell Talisman",
+          "uk": "Амулет із мушлі"
+        },
+        "cost": 20,
+        "value": 20,
+        "set": "",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 2,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "0f75f866-c9f9-458a-8baa-b09d8e668701",
+        "kind": "weapon",
+        "name": {
+          "el": "Ξύλινος πείρος",
+          "en": "Belaying Pin",
+          "uk": "Дерев’яний кнехт"
+        },
+        "cost": 8,
+        "value": 9,
+        "set": "",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 3,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "18d5ff26-d84b-490a-a72a-d3e1b6aaa239",
+        "kind": "collectible",
+        "name": {
+          "el": "Γαλάζιο θραύσμα",
+          "en": "Blue-glazed Shard",
+          "uk": "Уламок із блакитною глазур’ю"
+        },
+        "cost": 20,
+        "value": 1,
+        "set": "Brinebell",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 4,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "lore": {
+          "el": "Το σημάδι του κεραμοποιού δείχνει τη δεξαμενή.",
+          "en": "The potter’s mark points to the cistern.",
+          "uk": "Клеймо гончаря вказує на цистерну."
+        },
+        "category": "story",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "bc552eba-274a-4a8f-9db6-dc5409e39f52",
+        "kind": "collectible",
+        "name": {
+          "el": "Μικρή καμπάνα",
+          "en": "Bronze Bell Charm",
+          "uk": "Бронзовий дзвіночок"
+        },
+        "cost": 30,
+        "value": 1,
+        "set": "Brinebell",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 5,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "lore": {
+          "el": "Το πρώτο καλούπι του καμπανάρη σώθηκε στο πάνω κατάστρωμα.",
+          "en": "The first bell mold survived on the upper deck.",
+          "uk": "Перша форма дзвона збереглася на верхньому ярусі."
+        },
+        "category": "story",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "cfd9f20b-bf7a-47da-afc6-b050d9eb90f5",
+        "kind": "collectible",
+        "name": {
+          "el": "Χάρτης της παλίρροιας",
+          "en": "Tide Chart",
+          "uk": "Карта припливу"
+        },
+        "cost": 40,
+        "value": 1,
+        "set": "Brinebell",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 6,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "lore": {
+          "el": "Οι παλιοί ναύτες σημείωναν με μελάνι το γύρισμα του νερού.",
+          "en": "The old crews marked the turning water in ink.",
+          "uk": "Старі команди позначали зміну припливу чорнилом."
+        },
+        "category": "story",
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      },
+      {
+        "id": "cba743f8-6cca-48b5-a24a-f01279e4dddb",
+        "kind": "collectible",
+        "name": {
+          "el": "Ψηφιδωτό αστερία",
+          "en": "Starfish Mosaic",
+          "uk": "Мозаїка з морською зіркою"
+        },
+        "cost": 15,
+        "value": 1,
+        "set": "Brinebell",
+        "iconRows": 2,
+        "iconColumns": 4,
+        "iconFrame": 7,
+        "asset": "305bbe12-7082-4c8f-b30a-05354ed32fcf",
+        "lore": {
+          "el": "Η Ίριδα το έφτιαξε από σπασμένα πλακάκια του μόλου.",
+          "en": "Iris made it from broken quay tiles.",
+          "uk": "Ірис склала її з битих плиток причалу."
+        },
+        "url": "assets/305bbe12-7082-4c8f-b30a-05354ed32fcf.webp"
+      }
+    ],
+    "levels": [
+      {
+        "id": "54d91f1f-a52f-45c1-aeb3-8b042c215481",
+        "name": {
+          "el": "Η Αλαταγορά",
+          "en": "The Salt Market",
+          "uk": "Соляний ринок"
+        },
+        "theme": "harbor",
+        "length": 2600,
+        "scene": {
+          "speed": 150,
+          "light": 0.97,
+          "fog": 0,
+          "grain": 0.12,
+          "zoom": 1,
+          "far": 0.18,
+          "mid": 0.58,
+          "near": 0.92,
+          "floor": 350,
+          "floorVariant": 0,
+          "tint": "#8bbfbb",
+          "environment": "forest",
+          "weather": "clear"
+        },
+        "art": {
+          "far": "assets/1dfa843c-2277-4f60-afb3-b06150e34206.webp",
+          "near": null,
+          "ground": "assets/4f1e3c8a-135a-4784-a82a-5cced723b86b.webp",
+          "portrait": null,
+          "ui": null
+        },
+        "intro": {
+          "el": "Τα δίχτυα κρέμονται ακόμα βρεγμένα. Η Μάρα και ο Τέο βρίσκουν την κυρά Ίριδα κοντά στον πάγκο με τα βότανα.",
+          "en": "The nets are still wet. Mara and Teo find Iris by the herb stall.",
+          "uk": "Сіті ще мокрі. Мара й Тео знаходять Ірис біля ятки з травами."
+        },
+        "outro": {
+          "el": "Οι φύλακες αφήνουν πίσω τους θραύσματα από γαλάζιο πηλό. Η σφραγίδα οδηγεί στην παλιά δεξαμενή.",
+          "en": "The guards leave blue clay shards. Their maker’s mark leads to the old cistern.",
+          "uk": "Вартові залишають сині уламки. Клеймо веде до старої цистерни."
+        },
+        "encounters": [
+          {
+            "id": "c6779e86-23f2-40ac-a4a2-1afc7e0f92b6",
+            "x": 1580,
+            "waves": [
+              "2248a0e7-cfd3-45be-888d-9ac6d46eab34"
+            ],
+            "generated": false,
+            "entrance": "door",
+            "boss": false,
+            "district": 0,
+            "entry": {
+              "kind": "door",
+              "x": 1760,
+              "y": 350,
+              "width": 160,
+              "anchor": 0.91,
+              "aperture": {
+                "left": 0.32,
+                "right": 0.69,
+                "top": 0.235,
+                "bottom": 0.91
+              },
+              "asset": "369a34b7-c29c-4012-8db0-1f6a2dadddac",
+              "columns": 4,
+              "rows": 1,
+              "frames": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "cueSeconds": 0.6,
+              "exitX": 1680,
+              "exitY": 426,
+              "backing": null,
+              "url": "assets/369a34b7-c29c-4012-8db0-1f6a2dadddac.webp"
+            },
+            "label": {
+              "el": "Η φρουρά της αλαταγοράς"
+            }
+          }
+        ],
+        "shops": [
+          {
+            "id": "9c5a73a7-8b95-4b3c-9e62-8df6cda02700",
+            "x": 930,
+            "name": {
+              "el": "Ο πάγκος της Ίριδας",
+              "en": "Iris’s Stall",
+              "uk": "Ятка Ірис"
+            },
+            "generatedStock": false,
+            "stock": [
+              "3f22cc88-b3a4-4bb7-85b0-72c98eeffd9b",
+              "34716f61-e617-4c61-a1f3-949a7e496e30",
+              "a9b66606-2915-43eb-959d-cf2f28920896",
+              "0f75f866-c9f9-458a-8baa-b09d8e668701",
+              "cba743f8-6cca-48b5-a24a-f01279e4dddb"
+            ],
+            "asset": "b72db31f-ddb6-4487-8a15-c6260ea93463",
+            "anchor": 0.97,
+            "width": 205,
+            "y": 405,
+            "placement": {
+              "surface": "ground"
+            },
+            "url": "assets/b72db31f-ddb6-4487-8a15-c6260ea93463.webp"
+          }
+        ],
+        "props": [
+          {
+            "id": "39adb34b-45b4-402e-80d4-84c253a87f81",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 590,
+            "y": 425,
+            "width": 55,
+            "material": "glass",
+            "hp": 30,
+            "drop": "coins",
+            "placement": {
+              "surface": "ground"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          },
+          {
+            "id": "639af659-87b6-4b1d-9d13-6a7fe8c5f603",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 2400,
+            "y": 470,
+            "width": 55,
+            "material": "wood",
+            "hp": 30,
+            "placement": {
+              "surface": "ground"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "drop": "weapon",
+            "collectible": "18d5ff26-d84b-490a-a72a-d3e1b6aaa239",
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          }
+        ],
+        "npcs": [
+          {
+            "id": "a7c37b2a-593e-4469-b3f8-a8721d0682c1",
+            "name": {
+              "el": "Ίριδα",
+              "en": "Iris",
+              "uk": "Ірис"
+            },
+            "line": {
+              "el": "Σπάσε το κιβώτιο στον μόλο για όστρακα. Θα σου φανούν χρήσιμα στον πάγκο μου. Οι φύλακες έφυγαν προς τη δεξαμενή.",
+              "en": "Break the quay crate for shells. You can spend them at my stall. The guards went toward the cistern.",
+              "uk": "Розбийте ящик на причалі й заберіть мушлі. Ними можна розплатитися в моїй ятці. Вартові пішли до цистерни."
+            },
+            "x": 350,
+            "y": 425,
+            "kind": "person",
+            "stationary": true,
+            "fearful": false,
+            "asset": "cab4096c-42ca-4d25-8857-67589477aa23",
+            "height": 99,
+            "placement": {
+              "surface": "ground"
+            },
+            "url": "assets/cab4096c-42ca-4d25-8857-67589477aa23.webp",
+            "registration": null
+          }
+        ],
+        "minigame": null,
+        "ambient": [],
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "c1-approach",
+              "at": 165,
+              "kind": "approach",
+              "text": {
+                "el": "Μίλα στην Ίριδα στον μόλο.",
+                "en": "Ask Iris on the quay.",
+                "uk": "Поговоріть з Ірис біля причалу."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c1-objective",
+              "at": 760,
+              "kind": "objective",
+              "text": {
+                "el": "Με όστρακα αγοράζεις εφόδια στον πάγκο.",
+                "en": "Spend shells on supplies at the stall.",
+                "uk": "За мушлі можна придбати припаси."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c1-threat",
+              "at": 1200,
+              "kind": "threat",
+              "text": {
+                "el": "Ακούγονται βήματα στο εργαστήρι.",
+                "en": "Footsteps in the workshop.",
+                "uk": "Кроки в майстерні."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c1-breather",
+              "at": 1655,
+              "kind": "breather",
+              "text": {
+                "el": "Η δίοδος άνοιξε.",
+                "en": "The way is clear.",
+                "uk": "Прохід вільний."
+              },
+              "duration": 3.2,
+              "waitFor": "c6779e86-23f2-40ac-a4a2-1afc7e0f92b6",
+              "heal": 10,
+              "energy": 12
+            }
+          ]
+        },
+        "authoring": {
+          "strict": true
+        },
+        "vehicle": null,
+        "layers": [],
+        "entryUrl": null,
+        "groundRows": 1
+      },
+      {
+        "id": "3e897013-be78-44ab-ab8f-a0ebe96fc4d8",
+        "name": {
+          "el": "Η Κάτω Δεξαμενή",
+          "en": "The Lower Cistern",
+          "uk": "Нижня цистерна"
+        },
+        "theme": "town",
+        "length": 2600,
+        "scene": {
+          "speed": 150,
+          "light": 0.9,
+          "fog": 0,
+          "grain": 0.12,
+          "zoom": 1,
+          "far": 0.18,
+          "mid": 0.58,
+          "near": 0.92,
+          "floor": 350,
+          "floorVariant": 0,
+          "tint": "#8bbfbb",
+          "environment": "forest",
+          "weather": "clear"
+        },
+        "art": {
+          "far": "assets/aa8f6516-fb74-4d87-8702-0605a7432f2f.webp",
+          "near": null,
+          "ground": null,
+          "portrait": null,
+          "ui": null
+        },
+        "intro": {
+          "el": "Η στάθμη ανεβαίνει. Πέρασε από το κιβώτιο της αντλίας και κατέβα στον αγωγό όταν ο διάδρομος στρίψει.",
+          "en": "The water is rising. Pass the pump station, then follow the gallery down at the bend.",
+          "uk": "Вода прибуває. Миніть насос і спустіться галереєю на повороті."
+        },
+        "outro": {
+          "el": "Το θυρόφραγμα μένει ανοιχτό. Μένει να χτυπήσει το καμπανάρι.",
+          "en": "The sluice holds open. Now the tower bell must ring.",
+          "uk": "Шлюз лишився відкритим. Тепер має пролунати дзвін."
+        },
+        "encounters": [
+          {
+            "id": "b5d79304-d8bb-4f30-8c5b-99da12c5ab5b",
+            "x": 2080,
+            "waves": [
+              "035b218e-3df3-402c-ab45-281dbe699baf"
+            ],
+            "generated": false,
+            "entrance": "side",
+            "boss": false,
+            "district": 1,
+            "entry": {
+              "kind": "side",
+              "x": 2270,
+              "y": 355,
+              "width": 260,
+              "anchor": 0.78,
+              "columns": 4,
+              "rows": 1,
+              "frames": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "backing": null,
+              "url": null
+            },
+            "label": {
+              "el": "Περίπολος του αγωγού"
+            }
+          }
+        ],
+        "shops": [],
+        "props": [
+          {
+            "id": "a0ce794b-2f09-4696-8b5f-accaa5a161cf",
+            "kind": "landmark",
+            "x": 444,
+            "y": 402,
+            "width": 135,
+            "material": "wood",
+            "hp": 30,
+            "placement": {
+              "surface": "deck-0"
+            },
+            "asset": "afd5c230-9536-45b9-8c0b-e6ed667167ee",
+            "anchor": 0.956,
+            "geometry": {
+              "footprint": {
+                "width": 54,
+                "depth": 17,
+                "solid": true
+              },
+              "body": {
+                "height": 154
+              },
+              "occlusion": {
+                "split": 0.64
+              }
+            },
+            "url": "assets/afd5c230-9536-45b9-8c0b-e6ed667167ee.webp",
+            "registration": null
+          },
+          {
+            "id": "45450ec5-5ffa-4c14-9629-b63442fe45e0",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 800,
+            "y": 470,
+            "width": 55,
+            "material": "glass",
+            "hp": 30,
+            "placement": {
+              "surface": "deck-0"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          },
+          {
+            "id": "457eaff2-4666-4e21-b751-a4a86bb49333",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 2400,
+            "y": 470,
+            "width": 55,
+            "material": "wood",
+            "hp": 30,
+            "placement": {
+              "surface": "deck-2"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "collectible": "cfd9f20b-bf7a-47da-afc6-b050d9eb90f5",
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          }
+        ],
+        "npcs": [],
+        "minigame": {
+          "kind": "ruins",
+          "mechanicsVersion": 1,
+          "duration": 20,
+          "useDifficulty": false,
+          "target": 7,
+          "damage": 5,
+          "reward": 13,
+          "name": {
+            "el": "ΒΡΟΧΗ ΘΡΑΥΣΜΑΤΩΝ",
+            "en": "FRAGMENT RAIN",
+            "uk": "ДОЩ УЛАМКІВ"
+          },
+          "briefing": {
+            "el": "Η οροφή θρυμματίζεται. Απόφυγε τους κύκλους πτώσης ή χτύπα χαμηλά τα θραύσματα. Μόλις περάσει ο κίνδυνος, ακολούθησε τη στοά προς τα κάτω.",
+            "en": "The roof is breaking. Avoid marked impacts or strike the low shards. When the danger passes, follow the gallery down.",
+            "uk": "Стеля руйнується. Уникайте позначених місць падіння або бийте низькі уламки. Коли загроза мине, спускайтеся галереєю."
+          },
+          "x": 444,
+          "stationId": "a0ce794b-2f09-4696-8b5f-accaa5a161cf",
+          "artAsset": "0789c2a7-204f-44b8-8775-abf45ecb7313",
+          "artUrl": "assets/0789c2a7-204f-44b8-8775-abf45ecb7313.webp"
+        },
+        "route": {
+          "enabled": true,
+          "mode": "descent",
+          "width": 190,
+          "points": [
+            {
+              "s": 0,
+              "x": 0,
+              "y": 425
+            },
+            {
+              "s": 884,
+              "x": 884,
+              "y": 425
+            },
+            {
+              "s": 1404,
+              "x": 884,
+              "y": 945
+            },
+            {
+              "s": 2600,
+              "x": 2080,
+              "y": 945
+            }
+          ],
+          "laneScale": 0.4,
+          "authoredScenery": true
+        },
+        "ambient": [],
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "c2-approach",
+              "at": 180,
+              "kind": "approach",
+              "text": {
+                "el": "Πρόσεχε την οροφή κοντά στην αντλία.",
+                "en": "Watch the ceiling near the pump.",
+                "uk": "Стережіться стелі біля насоса."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c2-objective",
+              "at": 760,
+              "kind": "objective",
+              "text": {
+                "el": "Στη στροφή, κινήσου προς τα κάτω.",
+                "en": "Move down at the bend.",
+                "uk": "На повороті рухайтеся вниз."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c2-threat",
+              "at": 1700,
+              "kind": "threat",
+              "text": {
+                "el": "Περιπολία στην κάτω στοά.",
+                "en": "A patrol in the lower gallery.",
+                "uk": "Патруль у нижній галереї."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c2-breather",
+              "at": 2155,
+              "kind": "breather",
+              "text": {
+                "el": "Η δίοδος άνοιξε.",
+                "en": "The way is clear.",
+                "uk": "Прохід вільний."
+              },
+              "duration": 3.2,
+              "waitFor": "b5d79304-d8bb-4f30-8c5b-99da12c5ab5b",
+              "heal": 10,
+              "energy": 12
+            }
+          ]
+        },
+        "authoring": {
+          "strict": true
+        },
+        "layers": [
+          {
+            "asset": "7c5c76fe-acdb-40dd-9577-d83c1174edaa",
+            "plane": "mid",
+            "factor": 1,
+            "x": 107,
+            "y": 258,
+            "height": 332,
+            "width": 710,
+            "anchor": 0,
+            "url": "assets/7c5c76fe-acdb-40dd-9577-d83c1174edaa.webp"
+          },
+          {
+            "asset": "7c5c76fe-acdb-40dd-9577-d83c1174edaa",
+            "plane": "mid",
+            "factor": 1,
+            "x": 1819,
+            "y": 764,
+            "height": 378,
+            "width": 1042,
+            "anchor": 0,
+            "url": "assets/7c5c76fe-acdb-40dd-9577-d83c1174edaa.webp"
+          },
+          {
+            "asset": "937e2f62-1aa0-4014-b11c-e0dc714794ab",
+            "plane": "mid",
+            "factor": 1,
+            "x": 880,
+            "y": 231,
+            "height": 912,
+            "width": 840,
+            "anchor": 0,
+            "url": "assets/937e2f62-1aa0-4014-b11c-e0dc714794ab.webp"
+          }
+        ],
+        "vehicle": null,
+        "entryUrl": null,
+        "groundRows": 3
+      },
+      {
+        "id": "a09166a7-40e0-4abd-adc5-567a19d4a3d3",
+        "name": {
+          "el": "Ο Πύργος της Παλίρροιας",
+          "en": "The Tide Tower",
+          "uk": "Вежа припливу"
+        },
+        "theme": "castle",
+        "length": 2600,
+        "scene": {
+          "speed": 150,
+          "light": 0.93,
+          "fog": 0,
+          "grain": 0.12,
+          "zoom": 1,
+          "far": 0.18,
+          "mid": 0.58,
+          "near": 0.92,
+          "floor": 350,
+          "floorVariant": 0,
+          "tint": "#8bbfbb",
+          "environment": "forest",
+          "weather": "clear"
+        },
+        "art": {
+          "far": "assets/95da0d4a-6aaf-49e2-9ecc-add75fa8fdf1.webp",
+          "near": null,
+          "ground": "assets/4f1e3c8a-135a-4784-a82a-5cced723b86b.webp",
+          "portrait": null,
+          "ui": null
+        },
+        "intro": {
+          "el": "Χρησιμοποίησε το αναβατόριο. Ο τελευταίος φύλακας περιμένει στη πάνω στοά.",
+          "en": "Take the lift. The last guardian is waiting on the upper gallery.",
+          "uk": "Скористайтеся підйомником. Останній вартовий чекає у верхній галереї."
+        },
+        "outro": {
+          "el": "Ο χαλκός ηχεί πάνω από τα κεραμίδια. Στο λιμάνι, τα πληρώματα λύνουν τους κάβους.",
+          "en": "Bronze rings above the roof tiles. Down at the quay, crews cast off.",
+          "uk": "Бронза лунає над дахами. Біля причалу команди віддають швартови."
+        },
+        "encounters": [
+          {
+            "id": "9a666b63-b948-46d8-907a-23ea8e3437fd",
+            "x": 2170,
+            "waves": [
+              "035b218e-3df3-402c-ab45-281dbe699baf"
+            ],
+            "generated": false,
+            "entrance": "side",
+            "boss": true,
+            "district": 1,
+            "entry": {
+              "kind": "side",
+              "x": 2250,
+              "y": 355,
+              "width": 260,
+              "anchor": 0.78,
+              "columns": 4,
+              "rows": 1,
+              "frames": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "backing": null,
+              "url": null
+            },
+            "bossType": "395dcd03-14a1-4714-b7f5-89413a31724b",
+            "label": {
+              "el": "Ο Καμπανάρης"
+            },
+            "phaseMoves": [
+              {
+                "threshold": 0.48,
+                "signature": "dash",
+                "approach": "lumber",
+                "tell": 0.8,
+                "cooldown": 1.75
+              }
+            ]
+          }
+        ],
+        "shops": [],
+        "props": [
+          {
+            "id": "96d4301d-1f5c-455e-bb4d-4e50ac3a72b2",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 800,
+            "y": 470,
+            "width": 55,
+            "material": "glass",
+            "hp": 30,
+            "placement": {
+              "surface": "deck-0"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          },
+          {
+            "id": "9792efd3-f5dc-4e53-a293-d5ee8ff563d4",
+            "kind": "crate",
+            "generatedMaterial": true,
+            "x": 2400,
+            "y": 470,
+            "width": 55,
+            "material": "wood",
+            "hp": 30,
+            "placement": {
+              "surface": "deck-2"
+            },
+            "asset": "49f653e5-a8a4-43df-ba65-748ba5c95719",
+            "anchor": 0.94,
+            "collectible": "bc552eba-274a-4a8f-9db6-dc5409e39f52",
+            "url": "assets/49f653e5-a8a4-43df-ba65-748ba5c95719.webp",
+            "registration": null
+          }
+        ],
+        "npcs": [],
+        "minigame": null,
+        "route": {
+          "enabled": true,
+          "mode": "elevator",
+          "width": 190,
+          "points": [
+            {
+              "s": 0,
+              "x": 0,
+              "y": 945
+            },
+            {
+              "s": 884,
+              "x": 884,
+              "y": 945
+            },
+            {
+              "s": 1404,
+              "x": 884,
+              "y": 425
+            },
+            {
+              "s": 2600,
+              "x": 2080,
+              "y": 425
+            }
+          ],
+          "lift": {
+            "at": 884,
+            "to": 1404,
+            "duration": 5,
+            "asset": "9c8ab677-5555-409a-a116-b43813539b1e",
+            "surface": 0.71,
+            "name": {
+              "el": "Αναβατόριο",
+              "en": "Lift",
+              "uk": "Підйомник"
+            },
+            "url": "assets/9c8ab677-5555-409a-a116-b43813539b1e.webp"
+          }
+        },
+        "ambient": [],
+        "pacing": {
+          "enabled": true,
+          "beats": [
+            {
+              "id": "c3-approach",
+              "at": 300,
+              "kind": "approach",
+              "text": {
+                "el": "Το αναβατόριο οδηγεί στην πάνω στοά.",
+                "en": "The lift leads to the upper gallery.",
+                "uk": "Підйомник веде до верхньої галереї."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c3-objective",
+              "at": 720,
+              "kind": "objective",
+              "text": {
+                "el": "Χρησιμοποίησε το πλήκτρο Δράση δίπλα στο αναβατόριο.",
+                "en": "Use Action by the lift.",
+                "uk": "Активуйте підйомник кнопкою дії."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c3-threat",
+              "at": 1700,
+              "kind": "threat",
+              "text": {
+                "el": "Ο Καμπανάρης φυλάει τον μηχανισμό.",
+                "en": "The Bellkeeper guards the mechanism.",
+                "uk": "Дзвонар охороняє механізм."
+              },
+              "duration": 3.2
+            },
+            {
+              "id": "c3-breather",
+              "at": 2155,
+              "kind": "breather",
+              "text": {
+                "el": "Η δίοδος άνοιξε.",
+                "en": "The way is clear.",
+                "uk": "Прохід вільний."
+              },
+              "duration": 3.2,
+              "waitFor": "9a666b63-b948-46d8-907a-23ea8e3437fd",
+              "heal": 10,
+              "energy": 12
+            }
+          ]
+        },
+        "authoring": {
+          "strict": true
+        },
+        "vehicle": null,
+        "layers": [],
+        "entryUrl": null,
+        "groundRows": 1
+      }
+    ],
+    "menuEyebrow": {
+      "el": "ΤΟ ΛΙΜΑΝΙ ΤΗΣ ΑΛΜΗΣ",
+      "en": "THE BRINE HARBOR",
+      "uk": "СОЛОНА ГАВАНЬ"
+    },
+    "menuTagline": {
+      "el": "Φέρε πίσω το σήμα της παλίρροιας.",
+      "en": "Bring back the tide signal.",
+      "uk": "Поверніть сигнал припливу."
+    },
+    "currencyName": {
+      "el": "όστρακα",
+      "en": "shells",
+      "uk": "мушлі"
+    },
+    "sceneVersion": 2,
+    "rules": {
+      "life.startEnergy": 100,
+      "enemy.pressure": 1.5,
+      "world.encounterLead": 225
+    },
+    "menuArt": "1611edcf-2c7b-443e-b476-dd5eaf46a816",
+    "iconUrl": null,
+    "iconSize": null,
+    "toolsUrl": null,
+    "menuUrl": "assets/1611edcf-2c7b-443e-b476-dd5eaf46a816.webp"
+  },
+  "enemiesBase": "assets/",
+  "enemiesMeta": "assets/enemies.json"
+}

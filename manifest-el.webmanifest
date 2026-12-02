@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Brinebell",
+  "short_name": "Brinebell",
+  "lang": "el",
+  "start_url": "./?lang=el",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#081320",
+  "theme_color": "#0b1423",
+  "icons": []
+}
