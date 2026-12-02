@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "f06a01b7-9cab-4aca-b9c5-536d2c151180",
   "name": "Brinebell",
-  "revision": 192,
+  "revision": 197,
   "setting": {
     "genre": "custom",
     "description": "An ink-and-watercolor fantasy of a Mediterranean tidal port. Two tradespeople cross the salt market and a flooded ceramic cistern to reclaim a stolen tide bell before the incoming spring tide. No modern city, technology or existing franchise."
@@ -1552,9 +1552,9 @@
           "ui": null
         },
         "intro": {
-          "el": "Η στάθμη ανεβαίνει. Πέρασε την αντλία και ακολούθησε τα πέτρινα σκαλιά προς τα δεξιά, στην κάτω στοά.",
-          "en": "The water is rising. Pass the pump and follow the stone steps to the right into the lower gallery.",
-          "uk": "Вода прибуває. Миніть насос і йдіть кам’яними сходами праворуч до нижньої галереї."
+          "el": "Η στάθμη ανεβαίνει. Πέρασε την αντλία και ακολούθησε την πέτρινη γέφυρα προς την κάτω στοά.",
+          "en": "The water is rising. Pass the pump and cross the stone aqueduct into the lower gallery.",
+          "uk": "Вода прибуває. Миніть насос і йдіть кам’яним мостом до нижньої галереї."
         },
         "outro": {
           "el": "Το θυρόφραγμα μένει ανοιχτό. Μένει να χτυπήσει το καμπανάρι.",
@@ -1676,9 +1676,9 @@
             "uk": "ДОЩ УЛАМКІВ"
           },
           "briefing": {
-            "el": "Η οροφή θρυμματίζεται. Απόφυγε τους κύκλους πτώσης ή χτύπα χαμηλά τα θραύσματα. Μόλις περάσει ο κίνδυνος, ακολούθησε τη στοά προς τα κάτω.",
-            "en": "The roof is breaking. Avoid marked impacts or strike the low shards. When the danger passes, follow the gallery down.",
-            "uk": "Стеля руйнується. Уникайте позначених місць падіння або бийте низькі уламки. Коли загроза мине, спускайтеся галереєю."
+            "el": "Η οροφή θρυμματίζεται. Απόφυγε τους κύκλους πτώσης ή χτύπα χαμηλά τα θραύσματα. Μόλις περάσει ο κίνδυνος, συνέχισε δεξιά πάνω στη γέφυρα.",
+            "en": "The roof is breaking. Avoid marked impacts or strike the low shards. When the danger passes, continue right across the aqueduct.",
+            "uk": "Стеля руйнується. Уникайте позначених місць падіння або бийте низькі уламки. Коли загроза мине, ідіть мостом праворуч."
           },
           "x": 444,
           "stationId": "a0ce794b-2f09-4696-8b5f-accaa5a161cf",
@@ -1696,22 +1696,22 @@
               "y": 425
             },
             {
-              "s": 884,
-              "x": 884,
+              "s": 891,
+              "x": 891,
               "y": 425
             },
             {
-              "s": 1404,
-              "x": 1384,
-              "y": 565
+              "s": 1620,
+              "x": 1615,
+              "y": 506
             },
             {
               "s": 2600,
-              "x": 2580,
-              "y": 565
+              "x": 2595,
+              "y": 506
             }
           ],
-          "laneScale": 0.4,
+          "laneScale": 0.58,
           "authoredScenery": true,
           "sideDescent": true
         },
@@ -1773,37 +1773,15 @@
         },
         "layers": [
           {
-            "asset": "7c5c76fe-acdb-40dd-9577-d83c1174edaa",
+            "asset": "adab528d-cd0a-47c1-8ea6-fe6d4ffac6cd",
             "plane": "mid",
             "factor": 1,
-            "x": 149,
-            "y": 289,
-            "height": 294,
-            "width": 502,
+            "x": 1335,
+            "y": -147,
+            "height": 973.3333333333334,
+            "width": 2920,
             "anchor": 0,
-            "url": "assets/7c5c76fe-acdb-40dd-9577-d83c1174edaa.webp"
-          },
-          {
-            "asset": "7c5c76fe-acdb-40dd-9577-d83c1174edaa",
-            "plane": "mid",
-            "factor": 1,
-            "x": 2500,
-            "y": 441,
-            "height": 260,
-            "width": 964,
-            "anchor": 0,
-            "url": "assets/7c5c76fe-acdb-40dd-9577-d83c1174edaa.webp"
-          },
-          {
-            "asset": "c78c9b2f-91a5-4b5e-a686-b69affad889d",
-            "plane": "mid",
-            "factor": 1,
-            "x": 1209.5,
-            "y": 198,
-            "height": 582,
-            "width": 1621,
-            "anchor": 0,
-            "url": "assets/c78c9b2f-91a5-4b5e-a686-b69affad889d.webp"
+            "url": "assets/adab528d-cd0a-47c1-8ea6-fe6d4ffac6cd.webp"
           }
         ],
         "vehicle": null,

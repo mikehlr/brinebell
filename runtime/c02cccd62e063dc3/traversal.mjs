@@ -6,7 +6,7 @@ export const ROUTE_MODES=['horizontal','descent','elevator'];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 export function routePreset(mode,length,floor=350){const first=Math.round(length*.34),travel=mode==='horizontal'?0:Math.min(700,Math.round(length*.2)),y=mode==='elevator'?425+travel:floor+75;return {enabled:mode!=='elevator',mode,width:190,points:mode==='horizontal'?[{s:0,x:0,y},{s:length,x:length,y}]:[{s:0,x:0,y},{s:first,x:first,y},{s:first+travel,x:first,y:y+(mode==='elevator'?-travel:travel)},{s:length,x:length-travel,y:y+(mode==='elevator'?-travel:travel)}],...(mode==='elevator'?{lift:{at:first,to:first+travel,duration:7}}:{})};}
 export function routeSegment(level,s){const points=level.route?.enabled===false?null:level.route?.points;if(!points?.length)return null;for(let i=1;i<points.length;i++)if(s<points[i].s||i===points.length-1)return {a:points[i-1],b:points[i],index:i-1};}
-export function routePoint(level,s,lane=425){const segment=routeSegment(level,s);if(!segment)return {x:s,y:lane,tx:1,ty:0};const {a,b}=segment,dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);let tx=dx/length,ty=dy/length;const sample=q=>{const z=routeSegment(level,q),t=clamp((q-z.a.s)/(z.b.s-z.a.s),0,1);return {x:z.a.x+(z.b.x-z.a.x)*t,y:z.a.y+(z.b.y-z.a.y)*t};},lo=sample(Math.max(0,s-70)),hi=sample(Math.min(level.length,s+70)),span=Math.hypot(hi.x-lo.x,hi.y-lo.y);if(span){tx=(hi.x-lo.x)/span;ty=(hi.y-lo.y)/span;}const t=clamp((s-a.s)/(b.s-a.s),0,1),offset=(lane-(level.scene.floor+75))*(level.route.laneScale??1);return {x:a.x+dx*t-(level.route.sideDescent?0:ty*offset),y:a.y+dy*t+(level.route.sideDescent?offset:tx*offset),tx,ty};}
+export function routePoint(level,s,lane=425){const segment=routeSegment(level,s);if(!segment)return {x:s,y:lane,tx:1,ty:0};const {a,b}=segment,dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);let tx=dx/length,ty=dy/length;const sample=q=>{const z=routeSegment(level,q),t=clamp((q-z.a.s)/(z.b.s-z.a.s),0,1);return {x:z.a.x+(z.b.x-z.a.x)*t,y:z.a.y+(z.b.y-z.a.y)*t};},lo=sample(Math.max(0,s-70)),hi=sample(Math.min(level.length,s+70)),span=Math.hypot(hi.x-lo.x,hi.y-lo.y);if(span){tx=(hi.x-lo.x)/span;ty=(hi.y-lo.y)/span;}const raw=(s-a.s)/(b.s-a.s),t=level.route.authoredScenery?raw:clamp(raw,0,1),offset=(lane-(level.scene.floor+75))*(level.route.laneScale??1);return {x:a.x+dx*t-(level.route.sideDescent?0:ty*offset),y:a.y+dy*t+(level.route.sideDescent?offset:tx*offset),tx,ty};}
 export function routeInput(level,h,input){if(!level.route||level.route.enabled===false||level.route.sideDescent){h.travelPose=null;return input;}const p=routePoint(level,h.x),segment=routeSegment(level,h.x),vertical=segment.a.x===segment.b.x;if(vertical){if(Math.abs(input.y||0)>.08)h.travelPose=input.y>0?'walkDown':'walkUp';else h.travelPose||=segment.b.y>segment.a.y?'walkDown':'walkUp';}else h.travelPose=null;return {...input,x:(input.x||0)*p.tx+(input.y||0)*p.ty,y:-(input.x||0)*p.ty+(input.y||0)*p.tx};}
 export function routeView(r){const l=r.config.campaign.levels[r.level],p=routePoint(l,r.camera+480,l.scene.floor+75);
  const y=l.route?.sideDescent?
@@ -46,7 +46,24 @@ export function renderRouteWorld(ctx,r,options,draw){const l=r.config.campaign.l
    ctx.drawImage(im,frame%columns*sw,Math.floor(frame/columns)*sh,sw,sh,x,y,width,layer.height);
   }
  };
- ctx.save();ctx.globalAlpha=1;ctx.fillStyle='#06121d';ctx.fillRect(0,0,960,540);const bg=draw.cache.get(l.art.far);if(bg){const cols=l.route.backgroundColumns||1,rows=l.route.backgroundRows||1,f=l.route.backgroundFrame||0,sw=bg.naturalWidth/cols,sh=bg.naturalHeight/rows;ctx.drawImage(bg,f%cols*sw,Math.floor(f/cols)*sh,sw,sh,-40-(options.parallax===false?0:view.x*.025%40),-40-(options.parallax===false?0:view.y*.025%40),1040,620);}drawScenery('back');const points=l.route.points,width=l.route.width||190;
+ ctx.save();ctx.globalAlpha=1;ctx.fillStyle='#06121d';ctx.fillRect(0,0,960,540);
+ const bg=draw.cache.get(l.art.far);
+ if(bg){
+  const cols=l.route.backgroundColumns||1,rows=l.route.backgroundRows||1,frame=l.route.backgroundFrame||0;
+  const sw=bg.naturalWidth/cols,sh=bg.naturalHeight/rows;
+  if(l.route.authoredScenery){
+   // A single painted reservoir needs overscan and continuous drift, not wrapping.
+   const scale=Math.max(1040/sw,620/sh),w=sw*scale,h=sh*scale;
+   const marginX=(w-960)/2,marginY=(h-540)/2;
+   const x=options.parallax===false?0:clamp(view.x*.035,-marginX,marginX);
+   const y=options.parallax===false?0:clamp(view.y*.045,-marginY,marginY);
+   ctx.drawImage(bg,frame%cols*sw,Math.floor(frame/cols)*sh,sw,sh,-marginX-x,-marginY-y,w,h);
+  }else{
+   const x=options.parallax===false?0:view.x*.025%40,y=options.parallax===false?0:view.y*.025%40;
+   ctx.drawImage(bg,frame%cols*sw,Math.floor(frame/cols)*sh,sw,sh,-40-x,-40-y,1040,620);
+  }
+ }
+ drawScenery('back');const points=l.route.points,width=l.route.width||190;
  if(!l.route.authoredScenery){
  function path(){ctx.beginPath();points.forEach((p,i)=>{const x=p.x-view.x,y=p.y-view.y;i&&!(l.route.lift&&points[i-1].s===l.route.lift.at)?ctx.lineTo(x,y):ctx.moveTo(x,y);});}
  ctx.lineJoin='round';ctx.lineCap='butt';path();ctx.strokeStyle='#030a10';ctx.lineWidth=width+30;ctx.stroke();path();ctx.strokeStyle='#657b86';ctx.lineWidth=width+8;ctx.stroke();ctx.save();path();ctx.lineWidth=width;ctx.strokeStyle='#1d3848';ctx.stroke();path();ctx.lineWidth=width; // Clip a physically continuous corridor, then tile the actual deck material.
